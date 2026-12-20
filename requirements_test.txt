@@ -1,2 +1,6 @@
 pytest==9.0.3
 pytest-homeassistant-custom-component==0.13.375
+grpcio>=1.86.1
+h11>=0.16.0
+josepy>=2.4.0
+urllib3>=2.8.1
